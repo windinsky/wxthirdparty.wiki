@@ -1,1 +1,1 @@
-[搭建公众号第三方平台应用](https://github.com/windinsky/wxthirdparty/wiki/%E5%BE%AE%E4%BF%A1%E7%AC%AC%E4%B8%89%E6%96%B9%E5%B9%B3%E5%8F%B0%E6%90%AD%E5%BB%BA%E6%B5%81%E7%A8%8B%E4%B9%8B%E5%87%86%E5%A4%87%E7%AF%87)
+#[搭建公众号第三方平台应用](https://github.com/windinsky/wxthirdparty/wiki/%E5%BE%AE%E4%BF%A1%E7%AC%AC%E4%B8%89%E6%96%B9%E5%B9%B3%E5%8F%B0%E6%90%AD%E5%BB%BA%E6%B5%81%E7%A8%8B%E4%B9%8B%E5%87%86%E5%A4%87%E7%AF%87)
